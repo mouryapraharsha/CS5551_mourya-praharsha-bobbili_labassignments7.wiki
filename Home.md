@@ -40,9 +40,15 @@ if user has not given the login page details, then this popup opens saying that 
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(17).png)
 
+the yslow has been created for all the html pages created.
+
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(18).png)
+
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(19).png)
+
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(20).png)
+
+
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222026%20(1).png)
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222048%20(1).png)
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222052.png)
