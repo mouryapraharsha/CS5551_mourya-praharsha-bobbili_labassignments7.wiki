@@ -1,1 +1,16 @@
-Welcome to the CS5551_mourya-praharsha-bobbili_labassignments7 wiki!
+
+ADVANCED SOFTWARE ENGINEERING - LAB ASSIGNMENT 7
+
+Name: mourya praharsha bobbili
+
+CLASS ID: 8
+
+> Extend your application created in Lab tutorial 7 with the following:
+
+Use at least one Cordova plugin related to your project
+
+Use Yslow to analyze the performance of all your HTML
+
+Deploy your application to your android device
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(11).png)
+
