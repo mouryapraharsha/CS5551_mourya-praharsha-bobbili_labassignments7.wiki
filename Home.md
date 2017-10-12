@@ -12,6 +12,8 @@ Use at least one Cordova plugin related to your project
 Use Yslow to analyze the performance of all your HTML
 
 Deploy your application to your android device
+
+the login page and registration are created and mashup page is created.
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(11).png)
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(12).png)
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(13).png)
