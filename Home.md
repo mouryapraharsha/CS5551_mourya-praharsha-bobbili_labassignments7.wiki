@@ -24,9 +24,9 @@ the login details are given for a sample login page.
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(12).png)
 
-the registration page is given here.
+> ## `the registration page is given here.`
 
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(13).png)
+> ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(13).png)
 
 the sample registration page is created.
 
