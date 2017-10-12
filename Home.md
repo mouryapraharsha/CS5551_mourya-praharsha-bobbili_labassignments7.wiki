@@ -5,13 +5,13 @@ Name: mourya praharsha bobbili
 
 CLASS ID: 8
 
-> Extend your application created in Lab tutorial 7 with the following:
+My project has been created in the following flow,
 
-Use at least one Cordova plugin related to your project
+1) used cordova plugin  
 
-Use Yslow to analyze the performance of all your HTML
+2) Yslow is used for anaylazing all my html documents.
 
-Deploy your application to your android device
+3) then i deployed all my files in my android device.
 
 the login page and registration are created and mashup page is created.
 
@@ -48,10 +48,17 @@ the yslow has been created for all the html pages created.
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(20).png)
 
+then i deployed all my files in my android project.
 
+the login page is done.
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222026%20(1).png)
+
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222048%20(1).png)
+
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222052.png)
+
+the registration page is deployed in my android device.
+
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222106.png)
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222145.png)
 
