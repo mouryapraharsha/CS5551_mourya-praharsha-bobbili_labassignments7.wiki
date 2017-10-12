@@ -5,20 +5,19 @@
 
 # CLASS ID: 8
 
-1. ### ## # My project has been created in the following flow,
+ ### My project has been created in the following flow,
+ ## #1) used cordova plugin  
 
-1. ### ## # 1) used cordova plugin  
+ ##  2) Yslow is used for anaylazing all my html documents.
 
-1. ### ## # 2) Yslow is used for anaylazing all my html documents.
-
-1. ### ## # 3) then i deployed all my files in my android device.
+ ##  3) then i deployed all my files in my android device.
 
 the login page and registration are created and mashup page is created.
 
-the login page is created and user can give his username and password and can login to his account.
-if not registered, the user can create his own signup details and can be registered.
+> ## the login page is created and user can give his username and password and can login to his account.
+> ## if not registered, the user can create his own signup details and can be registered.
 
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(11).png)
+> ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(11).png)
 
 > ## the login details are given for a sample login page.
 
@@ -28,32 +27,34 @@ if not registered, the user can create his own signup details and can be registe
 
 > ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(13).png)
 
-the sample registration page is created.
+> ## the sample registration page is created.
 
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(14).png)
+> ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(14).png)
 
-the signout page is created, if user want to go back to his page he can redirect his page.
+> ## the signout page is created, if user want to go back to his page he can redirect his page.
 
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(16).png)
+> ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(16).png)
 
-if user has not given the login page details, then this popup opens saying that user has not entered credentials.
+> ## if user has not given the login page details, then this popup opens saying that user has not entered credentials.
 
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(17).png)
+> ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(17).png)
 
-the yslow has been created for all the html pages created.
+> ## the yslow has been created for all the html pages created.
 
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(18).png)
+> ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(18).png)
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(19).png)
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(20).png)
 
-then i deployed all my files in my android project.
+> ## then i deployed all my files in my android project.
 
-the login page is done.
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222026%20(1).png)
 
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222048%20(1).png)
+> ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222026%20(1).png)
+
+> ## the login page is done
+
+> ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222048%20(1).png)
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222052.png)
 
