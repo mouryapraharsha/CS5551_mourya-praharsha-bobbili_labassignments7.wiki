@@ -13,4 +13,7 @@ Use Yslow to analyze the performance of all your HTML
 
 Deploy your application to your android device
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(11).png)
-
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(12).png)
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(13).png)
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(14).png)
+![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(16).png)
