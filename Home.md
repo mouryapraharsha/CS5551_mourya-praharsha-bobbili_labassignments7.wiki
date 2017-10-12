@@ -1,17 +1,17 @@
 
-ADVANCED SOFTWARE ENGINEERING - LAB ASSIGNMENT 7
+# ADVANCED SOFTWARE ENGINEERING - LAB ASSIGNMENT 7
 
-Name: mourya praharsha bobbili
+# Name: mourya praharsha bobbili
 
-CLASS ID: 8
+# CLASS ID: 8
 
-My project has been created in the following flow,
+1. ### ## # My project has been created in the following flow,
 
-1) used cordova plugin  
+1. ### ## # 1) used cordova plugin  
 
-2) Yslow is used for anaylazing all my html documents.
+1. ### ## # 2) Yslow is used for anaylazing all my html documents.
 
-3) then i deployed all my files in my android device.
+1. ### ## # 3) then i deployed all my files in my android device.
 
 the login page and registration are created and mashup page is created.
 
@@ -20,9 +20,9 @@ if not registered, the user can create his own signup details and can be registe
 
 ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(11).png)
 
-the login details are given for a sample login page.
+> ## the login details are given for a sample login page.
 
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(12).png)
+> ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot%20(12).png)
 
 > ## `the registration page is given here.`
 
