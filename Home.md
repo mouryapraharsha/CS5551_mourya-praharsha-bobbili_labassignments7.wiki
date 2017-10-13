@@ -13,10 +13,11 @@
  ##  3) then i deployed all my files in my android device.
 
 
-use cordova date picker as plugin
+> ## I used date picker as an cordova plugin
 
 
-![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222106.png)
+> ![](https://github.com/mouryapraharsha/CS5551_mourya-praharsha-bobbili_labassignments7/blob/master/documentation/Screenshot_20171011-222106.png)
+
 
 > ## To fill the DOB, he can pick his own date of birth, the datepicker popup opens and user can fill the date.
 
