@@ -12,6 +12,8 @@
 
  ##  3) then i deployed all my files in my android device.
 
+
+
 the login page and registration are created and mashup page is created.
 
 > ## the login page is created and user can give his username and password and can login to his account.
